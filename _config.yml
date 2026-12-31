@@ -1,8 +1,12 @@
 remote_theme: daattali/beautiful-jekyll@6.0.1
 
-exclude:
-  - README.md
-  - package-lock.json
-  - package.json
-  - playwright.config.ts
-  - tests/
+gems:
+  - jekyll-index-pages
+
+index_pages:
+  posts:
+    title: Dem Notes
+    excerpt: Not sure what this excerpt even is...
+    per_page: 20
+    permalink: /
+    layout: blog
