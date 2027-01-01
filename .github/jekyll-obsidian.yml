@@ -1,7 +1,10 @@
 title: Testing jekyll-obsidian
 website:
-  source: notes
+  source: vault
   theme: minimal
   content:
-    publish_by_default:
-      - .
+    publish_by_default: notes
+    default_type: page
+    directories:
+      doc:
+        - notes
