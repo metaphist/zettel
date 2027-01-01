@@ -8,6 +8,6 @@ updated: 2026-12-31
 
 - ADRs track progress and history similar to "handoffs"
 - create a glossary for shared language
-	- see Matt Pocock's agent skill suite
+	- see [Matt Pocock's agent skill suite](https://www.aihero.dev/skills)
 		- uses ADRs
 		- mints the glossary for you
