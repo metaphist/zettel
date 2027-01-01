@@ -1,15 +1,12 @@
 ---
-title: Jekyll Obsidian Notes
-content_type: page
-aliases: [Site home]
-tags: [jekyll-obsidian, guide]
-description: Testing 123
-cssclasses:
-  - website-home
-created: 2026-07-31
+publish: true
+title: Notes
+nav_order: 0
+tags:
+  - guide
+description: Configure, author, test, and deploy jekyll-obsidian.
+created: 2026-08-01
 updated: 2026-08-07
 ---
 
 # Notes Index
-
-some content
