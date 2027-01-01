@@ -1,12 +1,1 @@
-remote_theme: daattali/beautiful-jekyll@6.0.1
-
-gems:
-  - jekyll-index-pages
-
-index_pages:
-  posts:
-    title: Dem Notes
-    excerpt: Not sure what this excerpt even is...
-    per_page: 20
-    permalink: /
-    layout: blog
+remote_theme: huangyz0918/moving@0.3.2
