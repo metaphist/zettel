@@ -1,0 +1,384 @@
+{
+  "main": {
+    "id": "ecc337ad26a33a96",
+    "type": "split",
+    "children": [
+      {
+        "id": "af4a584949e21a70",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6ccee9468d6b07b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "What makes FFXI so iconic.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What makes FFXI so iconic"
+            }
+          },
+          {
+            "id": "d0fe59cbeddfebf1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "book of life.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "book of life"
+            }
+          },
+          {
+            "id": "5d70ecdc75628fcf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wip/Workout Routine.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Workout Routine"
+            }
+          },
+          {
+            "id": "d10a7f64db0e06b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Coding Tips.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "AI Coding Tips"
+            }
+          },
+          {
+            "id": "c5ca4980df61c638",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Learning Bass Guitar.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Learning Bass Guitar"
+            }
+          },
+          {
+            "id": "8d4ec5613f1d56d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wip/Workout Routine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Workout Routine"
+            }
+          },
+          {
+            "id": "3dd81a469e1bc17a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "private/2027 Resolutions.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2027 Resolutions"
+            }
+          },
+          {
+            "id": "a2dbd4af3bcd2949",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          },
+          {
+            "id": "a83b658d601510c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/What Made the MMO FFXI So Iconic.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "What Made the MMO FFXI So Iconic"
+            }
+          }
+        ],
+        "currentTab": 8
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e846c166a2bcd67a",
+    "type": "split",
+    "children": [
+      {
+        "id": "7bda8efdef72015c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d29f5b52c8dd9fb0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2a21c21d35c5436d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#games",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d63b7956f1dd18d9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300.5
+  },
+  "right": {
+    "id": "d4e365309a179ecc",
+    "type": "split",
+    "children": [
+      {
+        "id": "f739a5261f62d7da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b9a4d2a90faae00",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Crawl Walk Run.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Crawl Walk Run"
+            }
+          },
+          {
+            "id": "9d0323f734cf61ac",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Crawl Walk Run.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Crawl Walk Run"
+            }
+          },
+          {
+            "id": "f7715bacfb4880f7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "627c0ac3dbfa4392",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a3b98406776f7d8f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Crawl Walk Run.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Crawl Walk Run"
+            }
+          },
+          {
+            "id": "2acdc27335382ae0",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1798769319332-k1vwmc3",
+                      "conversationId": null,
+                      "draftModel": "opus",
+                      "providerId": "claude"
+                    }
+                  ],
+                  "activeTabId": "tab-1798769319332-k1vwmc3",
+                  "expandedTitleTabIds": [
+                    "tab-1798769319332-k1vwmc3"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "theme-toggle:Toggle to light mode": false,
+      "realclaudian:Open Claudian": false,
+      "github-sync:Sync with Remote": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "a83b658d601510c7",
+  "lastOpenFiles": [
+    "notes/Learning Bass Guitar.md",
+    "notes/index.md",
+    "notes/Identity of Games.md",
+    "notes/Genius.md",
+    "notes/Crawl Walk Run.md",
+    "notes/AI Coding Tips.md",
+    "_includes/website/note-header.html",
+    "_includes/website",
+    "_includes",
+    "_includes/website/node-header.html",
+    "notes/What Made the MMO FFXI So Iconic.md",
+    "index.md",
+    "_config.yml",
+    "jekyll-gh-pages.yml",
+    "private/2027 Resolutions.md",
+    "wip/Workout Routine.md",
+    "private",
+    "wip",
+    "What Made the MMO FFXI So Iconic.md",
+    "Learning Bass Guitar.md",
+    "Identity of Games.md",
+    "Genius.md",
+    "Crawl Walk Run.md",
+    "AI Coding Tips.md",
+    "B.A.D game notes/defense mechanics.md",
+    "B.A.D game notes/equipment ideas.md",
+    "B.A.D game notes/thief archetype.md",
+    "B.A.D game notes/thief archetype.md.tmp.25800.3597c81c8246",
+    "B.A.D game notes",
+    "book of life.md",
+    "High fantasy factions split.md",
+    "Welcome.md"
+  ]
+}
