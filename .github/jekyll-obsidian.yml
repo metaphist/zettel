@@ -1,10 +1,14 @@
-title: Testing jekyll-obsidian
+title: Zettelphist
 website:
   source: vault
-  theme: minimal
+  theme: docs
   content:
     publish_by_default: [notes]
-    default_type: page
     directories:
       doc:
         - notes
+  features:
+    tags: true
+  navigation:
+    docs:
+      visible: false

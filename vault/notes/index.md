@@ -1,11 +1,13 @@
 ---
 publish: true
-title: Notes
+title: Welcome to Zettelphist
 nav_order: 0
-tags: [guide]
-description: Configure, author, test, and deploy jekyll-obsidian.
-created: 2026-08-01
-updated: 2026-08-07
+tags: []
+description: 'A Zettelkasten stye digital garden'
+created: 2026-12-31
+updated: 2026-12-31
 ---
 
-# Notes Index
+# Welcome to Zettelphist
+
+Just random notes!

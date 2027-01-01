@@ -1,6 +1,11 @@
-# Identity of Games
+---
+description: ""
+tags: [gamedesign]
+created: 2026-03-15
+updated: 2026-12-31
+---
 
-#gamedesign
+# Identity of Games
 
 - games need strong identity to stand out
 - the 90s were the wild west of games - there was and industry but no playbook

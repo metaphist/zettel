@@ -1,6 +1,11 @@
-# Learning Bass Guitar
+---
+description: ''
+tags: [music]
+created: 2026-07-29
+updated: 2026-12-31
+---
 
-#music
+# Learning Bass Guitar
 
 In order of importance:
 

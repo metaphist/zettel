@@ -1,3 +1,9 @@
+---
+description: ''
+created: 2026-12-21
+updated: 2026-12-31
+---
+
 # AI Coding Tips
 
 - ADRs track progress and history similar to "handoffs"
