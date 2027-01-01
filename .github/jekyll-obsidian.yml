@@ -3,7 +3,7 @@ website:
   source: vault
   theme: minimal
   content:
-    publish_by_default: notes
+    publish_by_default: [notes]
     default_type: page
     directories:
       doc:
