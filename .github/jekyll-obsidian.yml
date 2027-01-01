@@ -2,3 +2,6 @@ title: My Site
 website:
   source: notes
   theme: minimal
+  content:
+    publish_by_default:
+      - .
